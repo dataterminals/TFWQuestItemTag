@@ -1,0 +1,17 @@
+# build intermediates: extracted base game assets + repack staging.
+# Do NOT commit decoded copyrighted base assets — keep them local (like the datamine repo).
+# A deliberately-built distribution pak under dist/ CAN be force-added if you choose to ship
+# it from git (siblings do); loose extracted assets below are always ignored.
+work/
+mods/*/work/
+*.uasset
+*.uexp
+
+# python
+__pycache__/
+*.pyc
+
+# OS cruft
+Thumbs.db
+.DS_Store
+desktop.ini
